@@ -876,6 +876,11 @@ Multimodal Agents are Susceptible to Environmental Distractions](https://arxiv.o
   [![Star](https://img.shields.io/github/stars/showlab/computer_use_ootb.svg?style=social&label=Star)](https://github.com/showlab/computer_use_ootb/tree/master)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://computer-use-ootb.github.io/)
 
++ [Sol Next: On-Device Autonomous Android Agent (4 Background Virtual Phones, Rust 2024 Core, BYOK, Source-Available v1.0)](https://github.com/chongyangzhang92-hub/Sol-Next)
+
+  [![Star](https://img.shields.io/github/stars/chongyangzhang92-hub/Sol-Next.svg?style=social&label=Star)](https://github.com/chongyangzhang92-hub/Sol-Next)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://solnext.app)
+
 ## Safety
 
 + [Adversarial Attacks on Multimodal Agents](https://github.com/ChenWu98/agent-attack)
