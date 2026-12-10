@@ -876,6 +876,11 @@ Multimodal Agents are Susceptible to Environmental Distractions](https://arxiv.o
   [![Star](https://img.shields.io/github/stars/showlab/computer_use_ootb.svg?style=social&label=Star)](https://github.com/showlab/computer_use_ootb/tree/master)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://computer-use-ootb.github.io/)
 
++ [Mearl: Unified browser, desktop, and mobile automation & debugging for AI agents](https://github.com/mearlhq/mearl)
+
+  [![Star](https://img.shields.io/github/stars/mearlhq/mearl.svg?style=social&label=Star)](https://github.com/mearlhq/mearl)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://mearlhq.github.io/mearl/en.html)
+
 ## Safety
 
 + [Adversarial Attacks on Multimodal Agents](https://github.com/ChenWu98/agent-attack)
