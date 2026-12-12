@@ -771,6 +771,11 @@ Multimodal Agents are Susceptible to Environmental Distractions](https://arxiv.o
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2508.05615)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://zju-real.github.io/gui-rcpo/)
 
++ [Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget](https://arxiv.org/abs/2612.00985) (Dec. 2026)
+
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.00985)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://huggingface.co/manina-ai/Manina-4B-HD-1.0)
+
 
 ## Surveys
 + [OS Agents: A Survey on MLLM-based Agents for General Computing Devices Use](https://github.com/OS-Agent-Survey/OS-Agent-Survey) (Dec. 2024)
