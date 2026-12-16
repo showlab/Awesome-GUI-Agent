@@ -798,6 +798,11 @@ Multimodal Agents are Susceptible to Environmental Distractions](https://arxiv.o
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2504.19838)
 
 ## Projects
++ [computer-use-mini: Single ~8 MB Rust MCP server for background desktop GUI, signed-in Chrome, PTY, and filesystem automation](https://github.com/joenayer/computer-use-mini)
+
+  [![Star](https://img.shields.io/github/stars/joenayer/computer-use-mini.svg?style=social&label=Star)](https://github.com/joenayer/computer-use-mini)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://joenayer.github.io/computer-use-mini/)
+
 + [PyAutoGUI](https://pyautogui.readthedocs.io/en/latest/index.html)
 
   [![Star](https://img.shields.io/github/stars/asweigart/pyautogui.svg?style=social&label=Star)](https://github.com/asweigart/pyautogui/tree/master)
