@@ -876,6 +876,11 @@ Multimodal Agents are Susceptible to Environmental Distractions](https://arxiv.o
   [![Star](https://img.shields.io/github/stars/showlab/computer_use_ootb.svg?style=social&label=Star)](https://github.com/showlab/computer_use_ootb/tree/master)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://computer-use-ootb.github.io/)
 
++ [ArsiDesk: Open-source AI agent for Windows desktop automation](https://github.com/mikilezen/arsidesk)
+
+  [![Star](https://img.shields.io/github/stars/mikilezen/arsidesk.svg?style=social&label=Star)](https://github.com/mikilezen/arsidesk)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://mikilezen.github.io/arsidesk-web/)
+
 ## Safety
 
 + [Adversarial Attacks on Multimodal Agents](https://github.com/ChenWu98/agent-attack)
