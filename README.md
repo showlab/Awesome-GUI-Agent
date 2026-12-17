@@ -876,6 +876,10 @@ Multimodal Agents are Susceptible to Environmental Distractions](https://arxiv.o
   [![Star](https://img.shields.io/github/stars/showlab/computer_use_ootb.svg?style=social&label=Star)](https://github.com/showlab/computer_use_ootb/tree/master)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://computer-use-ootb.github.io/)
 
++ [Tai'e AIOS: Custom AOSP 15 AI-Native Mobile OS for Concurrent Virtual-Display GUI Automation](https://github.com/TangGee/taie-aios)
+
+  [![Star](https://img.shields.io/github/stars/TangGee/taie-aios.svg?style=social&label=Star)](https://github.com/TangGee/taie-aios)
+
 ## Safety
 
 + [Adversarial Attacks on Multimodal Agents](https://github.com/ChenWu98/agent-attack)
