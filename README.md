@@ -876,6 +876,11 @@ Multimodal Agents are Susceptible to Environmental Distractions](https://arxiv.o
   [![Star](https://img.shields.io/github/stars/showlab/computer_use_ootb.svg?style=social&label=Star)](https://github.com/showlab/computer_use_ootb/tree/master)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://computer-use-ootb.github.io/)
 
++ [codex go: On-Device Codex CLI & Skydive-Class Background Virtual-Screen GUI Agent for Android 10–17 (VirtualDisplay + Set-of-Mark, Shizuku/ADB, BYOK)](https://github.com/chongyangzhang92-hub/codex-go)
+
+  [![Star](https://img.shields.io/github/stars/chongyangzhang92-hub/codex-go.svg?style=social&label=Star)](https://github.com/chongyangzhang92-hub/codex-go)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://solnext.app/demo.html)
+
 ## Safety
 
 + [Adversarial Attacks on Multimodal Agents](https://github.com/ChenWu98/agent-attack)
