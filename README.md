@@ -330,6 +330,12 @@ So then you can easily copy and use this information in your pull requests.
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2506.08972)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://ui-nexus.github.io/)
 
++ [Interactive Visual Gym: Evaluating Visual Interaction Models with Simulated Users in Interactive Worlds](https://arxiv.org/abs/2611.08286) (Nov. 2026, ICLR 2027)
+
+  [![Star](https://img.shields.io/github/stars/SalesforceAIResearch/Interactive-Visual-Gym.svg?style=social&label=Star)](https://github.com/SalesforceAIResearch/Interactive-Visual-Gym)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.08286)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://interactive-visual-gym.salesforceairesearch.com/)
+
 ## Models / Agents
 
 + [Grounding Open-Domain Instructions to Automate Web Support Tasks](https://web3.arxiv.org/abs/2103.16057) (Mar. 2021)
