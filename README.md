@@ -876,6 +876,11 @@ Multimodal Agents are Susceptible to Environmental Distractions](https://arxiv.o
   [![Star](https://img.shields.io/github/stars/showlab/computer_use_ootb.svg?style=social&label=Star)](https://github.com/showlab/computer_use_ootb/tree/master)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://computer-use-ootb.github.io/)
 
++ [SkyPilot: voice-driven Android agent that taps through your real apps](https://github.com/omarourrami0-droid/skypilot-android)
+
+  [![Star](https://img.shields.io/github/stars/omarourrami0-droid/skypilot-android.svg?style=social&label=Star)](https://github.com/omarourrami0-droid/skypilot-android)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://omarourrami0-droid.github.io/skypilot-android/)
+
 ## Safety
 
 + [Adversarial Attacks on Multimodal Agents](https://github.com/ChenWu98/agent-attack)
