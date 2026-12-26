@@ -876,6 +876,10 @@ Multimodal Agents are Susceptible to Environmental Distractions](https://arxiv.o
   [![Star](https://img.shields.io/github/stars/showlab/computer_use_ootb.svg?style=social&label=Star)](https://github.com/showlab/computer_use_ootb/tree/master)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://computer-use-ootb.github.io/)
 
++ [OpenDive: Voice-first desktop computer-use agent reading OS accessibility, browser DOM, and an optional local router before RAM-only vision](https://github.com/charleypepito1/opendive)
+
+  [![Star](https://img.shields.io/github/stars/charleypepito1/opendive.svg?style=social&label=Star)](https://github.com/charleypepito1/opendive)
+
 ## Safety
 
 + [Adversarial Attacks on Multimodal Agents](https://github.com/ChenWu98/agent-attack)
