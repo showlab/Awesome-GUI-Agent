@@ -798,6 +798,11 @@ Multimodal Agents are Susceptible to Environmental Distractions](https://arxiv.o
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2504.19838)
 
 ## Projects
+
++ [ru-skydive: Native Rust Windows 10/11 Autonomous Desktop Agent (84.5% WAA Official Mean) & Stdio MCP Server](https://github.com/uniteonline/ru-open-skydive)
+
+  [![Star](https://img.shields.io/github/stars/uniteonline/ru-open-skydive.svg?style=social&label=Star)](https://github.com/uniteonline/ru-open-skydive)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://en.modelseed.dev/docs/open-skydive-windows-alternative-deepseek-claude/)
 + [PyAutoGUI](https://pyautogui.readthedocs.io/en/latest/index.html)
 
   [![Star](https://img.shields.io/github/stars/asweigart/pyautogui.svg?style=social&label=Star)](https://github.com/asweigart/pyautogui/tree/master)
