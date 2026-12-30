@@ -772,6 +772,13 @@ Multimodal Agents are Susceptible to Environmental Distractions](https://arxiv.o
   [![Website](https://img.shields.io/badge/Website-9cf)](https://zju-real.github.io/gui-rcpo/)
 
 
++ [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286) (Dec. 2026)
+
+  [![Star](https://img.shields.io/github/stars/sunggukcha/tickcua.svg?style=social&label=Star)](https://github.com/sunggukcha/tickcua)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.44286)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://sunggukcha.github.io/tickcua/)
+
+
 ## Surveys
 + [OS Agents: A Survey on MLLM-based Agents for General Computing Devices Use](https://github.com/OS-Agent-Survey/OS-Agent-Survey) (Dec. 2024)
 
